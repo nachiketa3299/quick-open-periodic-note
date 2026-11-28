@@ -1,8 +1,8 @@
-# More Periodic Notes
+# Quick Open Periodic Note
 
 ## What does it do?
 
-More Periodic Notes adds commands and ribbon actions to open or create the current weekly, monthly, and yearly notes in Obsidian, on desktop and mobile.
+Quick Open Periodic Note adds commands and ribbon actions to open or create the current weekly, monthly, and yearly notes in Obsidian, on desktop and mobile.
 
 You can also look up periodic notes for a specific date and copy the corresponding weekly note name.
 
