@@ -28,7 +28,7 @@ const ko: Locale = {
 	'settings.heading.yearly': '연간 노트',
 	'settings.enable.name': '사용',
 	'settings.enable.desc':
-		'"{command}" 명령, 리본 동작, 날짜 조회에서 이 노트를 열거나 만듭니다. 리본 표시 여부는 Obsidian 설정에서 관리합니다.',
+		'"{command}" 명령, 리본 동작, 날짜 조회에서 이 노트를 열거나 만듭니다. 리본이나 모바일 하단 버튼에 표시할지는 Obsidian 설정에서 관리합니다.',
 	'settings.format.name': '이름 형식',
 	'settings.format.desc': 'Moment.js 형식으로 파일명을 정합니다. ',
 	'settings.format.reference': '형식 문법 보기',

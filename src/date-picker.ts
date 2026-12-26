@@ -17,7 +17,6 @@ export class DatePickerModal extends SuggestModal<DateAction> {
 		super(plugin.app);
 		this.setPlaceholder(t('picker.placeholder'));
 		this.inputEl.setAttribute('aria-label', t('command.findByDate'));
-		this.inputEl.value = moment().locale('en').format(DATE_FORMAT);
 		this.setInstructions([
 			{ command: '↑↓', purpose: t('picker.navigate') },
 			{ command: '↵', purpose: t('picker.choose') },
@@ -27,6 +26,7 @@ export class DatePickerModal extends SuggestModal<DateAction> {
 
 	async onOpen(): Promise<void> {
 		await super.onOpen();
+		this.inputEl.value = moment().locale('en').format(DATE_FORMAT);
 		this.inputEl.dispatchEvent(new Event('input', { bubbles: true }));
 		this.inputEl.select();
 	}
@@ -100,7 +100,7 @@ export class DatePickerModal extends SuggestModal<DateAction> {
 			await this.plugin.openPeriodicNote(action.period, action.date);
 			return;
 		}
-		await this.inputEl.ownerDocument.defaultView!.navigator.clipboard.writeText(action.name);
+		await this.inputEl.win.navigator.clipboard.writeText(action.name);
 		new Notice(t('notice.copied', { name: action.name }));
 	}
 }

@@ -26,7 +26,7 @@ const en = {
 	'settings.heading.yearly': 'Yearly notes',
 	'settings.enable.name': 'Enable',
 	'settings.enable.desc':
-		'Enables opening or creating this note from "{command}", the ribbon, and the date lookup. Manage ribbon visibility in Obsidian settings.',
+		'Enables opening or creating this note from "{command}", the ribbon, and the date lookup. Manage the ribbon and mobile navigation buttons in Obsidian settings.',
 	'settings.format.name': 'Name format',
 	'settings.format.desc': 'Moment.js format for the file name. ',
 	'settings.format.reference': 'Syntax reference',

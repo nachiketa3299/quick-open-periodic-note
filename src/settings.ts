@@ -152,7 +152,6 @@ export class MorePeriodicNotesSettingTab extends PluginSettingTab {
 	}
 
 	private formatDefinition(period: PeriodDefinition, visible: () => boolean): SettingDefinition {
-		let sampleEl: HTMLElement | undefined;
 		const desc = createFragment((fragment) => {
 			fragment.appendText(t('settings.format.desc'));
 			fragment.createEl('a', {
@@ -161,7 +160,7 @@ export class MorePeriodicNotesSettingTab extends PluginSettingTab {
 			});
 			fragment.createEl('br');
 			fragment.appendText(t('settings.format.current'));
-			sampleEl = fragment.createEl('b', { cls: 'u-pop' });
+			fragment.createEl('b', { cls: 'u-pop' });
 		});
 
 		return {
@@ -169,6 +168,7 @@ export class MorePeriodicNotesSettingTab extends PluginSettingTab {
 			desc,
 			visible,
 			render: (setting) => {
+				const sampleEl = setting.descEl.querySelector<HTMLElement>('.u-pop');
 				setting.addMomentFormat((component) => {
 					component.setDefaultFormat(period.defaultFormat).setPlaceholder(period.defaultFormat);
 					if (sampleEl) {

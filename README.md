@@ -31,14 +31,23 @@ Existing notes are labeled **Open**; missing notes are labeled **Create**. A not
 
 Use the arrow keys and **Enter**, or tap an action on mobile. Press **Esc** to close. Invalid dates show an explanation instead of actions.
 
+## Mobile navigation bar
+
+Starting with Obsidian 1.16, phones use the **Native interface** by default. It has no ribbon button, so add the commands to the bar at the bottom of the screen instead:
+
+1. Open **Settings → Interface → Navigation**.
+2. Add **Open weekly note**, **Open monthly note**, **Open yearly note**, **Find periodic notes by date** or any other command of this plugin.
+
+The buttons use the same calendar icons as the ribbon. Commands that don't fit are listed in the **•••** menu. You can also add them above the keyboard in **Settings → Interface → Editor toolbar**.
+
 ## Ribbon and mobile Quick Access
 
 The plugin adds a ribbon action for each period and for **Find periodic notes by date**. The calendar icons show **W** for weekly, **M** for monthly, **Y** for yearly notes and a magnifying glass for date lookup. Each ribbon action runs the same action as its command.
 
-On mobile, assign one of these actions to the Quick Access ribbon button:
+On phones with **Native interface** turned off, or before Obsidian 1.16, assign one of these actions to the Quick Access ribbon button:
 
-1. Open **Settings → Appearance → Ribbon menu → Manage**.
-2. Set **Quick access** to **Open weekly note**, **Open monthly note**, **Open yearly note** or **Find periodic notes by date**.
+1. Open **Settings → Interface → Ribbon menu configuration**.
+2. Set **Quick access ribbon item** to **Open weekly note**, **Open monthly note**, **Open yearly note** or **Find periodic notes by date**.
 
 A short press runs the selected action. A long press opens the full ribbon menu.
 

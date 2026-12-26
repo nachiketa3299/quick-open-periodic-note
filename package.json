@@ -1,6 +1,6 @@
 {
   "name": "quick-open-periodic-note",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Open ISO weekly, monthly and yearly notes in Obsidian, on desktop and mobile.",
   "main": "main.js",
   "scripts": {
